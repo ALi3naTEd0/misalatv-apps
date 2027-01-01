@@ -4,7 +4,7 @@ name: misala.tv
 tagline: The dashboard for everything you watch
 icon: https://raw.githubusercontent.com/ALi3naTEd0/misalatv/main/packaging/homeserver/icon.png
 category: media
-version: "0.1.0-beta.10"
+version: "0.1.0-beta.11"
 port: 7791
 description: >-
   A scrobbler for your TV, your browser and Plex. misala.tv finds the TVs on your network, knows what plays on them and keeps the history at home. If you want, it also sends it to Trakt and Simkl.

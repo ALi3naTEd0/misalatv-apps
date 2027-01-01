@@ -2,7 +2,7 @@ version: "3.7"
 
 services:
   server:
-    image: ghcr.io/ali3nated0/misalatv:0.1.0-beta.10
+    image: ghcr.io/ali3nated0/misalatv:0.1.0-beta.11
     # the host's network: it finds your TVs there. The dashboard has its own
     # door (a key, then a code for each device), so no app_proxy
     network_mode: host
